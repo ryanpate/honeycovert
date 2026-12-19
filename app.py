@@ -1,5 +1,6 @@
 from flask import Flask, render_template, request, send_file, jsonify, send_from_directory, make_response, after_this_request
 from flask_compress import Compress
+import datetime
 import os
 from PIL import Image
 from pillow_heif import register_heif_opener, open_heif
@@ -30,6 +31,11 @@ Compress(app)
 
 # Create temp folder if it doesn't exist
 os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
+
+
+@app.context_processor
+def inject_current_year():
+    return {'current_year': datetime.date.today().year}
 
 
 @app.after_request
