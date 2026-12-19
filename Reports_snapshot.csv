@@ -1,0 +1,278 @@
+# ----------------------------------------
+# Reports snapshot
+# Account: ryanpate
+# Property: HoneyConvert
+# ----------------------------------------
+#  
+# Start date: 20251222
+# End date: 20260118
+Nth day,Active users
+0000,0
+0001,1
+0002,0
+0003,4
+0004,18
+0005,0
+0006,0
+0007,0
+0008,0
+0009,0
+0010,0
+0011,0
+0012,0
+0013,0
+0014,1
+0015,1
+0016,1
+0017,1
+0018,1
+0019,0
+0020,1
+0021,3
+0022,0
+0023,0
+0024,1
+0025,1
+0026,4
+0027,15
+
+# Start date: 20251222
+# End date: 20260118
+Nth day,New users
+0000,0
+0001,1
+0002,0
+0003,4
+0004,18
+0005,0
+0006,0
+0007,0
+0008,0
+0009,0
+0010,0
+0011,0
+0012,0
+0013,0
+0014,0
+0015,1
+0016,1
+0017,1
+0018,1
+0019,0
+0020,1
+0021,4
+0022,0
+0023,0
+0024,1
+0025,1
+0026,4
+0027,14
+
+# Start date: 20251222
+# End date: 20260118
+Nth day,Average engagement time per active user
+0000,0
+0001,0
+0002,0
+0003,7.5
+0004,4.333333333333333
+0005,0
+0006,0
+0007,0
+0008,0
+0009,0
+0010,0
+0011,0
+0012,0
+0013,0
+0014,46
+0015,47
+0016,1
+0017,0
+0018,4
+0019,0
+0020,0
+0021,3
+0022,0
+0023,0
+0024,0
+0025,0
+0026,0
+0027,0.7333333333333333
+
+# Start date: 20251222
+# End date: 20260118
+Nth day,Total revenue
+0000,0
+0001,0
+0002,0
+0003,0
+0004,0
+0005,0
+0006,0
+0007,0
+0008,0
+0009,0
+0010,0
+0011,0
+0012,0
+0013,0
+0014,0
+0015,0
+0016,0
+0017,0
+0018,0
+0019,0
+0020,0
+0021,0
+0022,0
+0023,0
+0024,0
+0025,0
+0026,0
+0027,0
+
+# Where do your new users come from?
+# Start date: 20251222
+# End date: 20260118
+First user primary channel group (Default Channel Group),New users
+Direct,49
+Organic Search,3
+
+#  
+# Start date: 20251222
+# End date: 20260118
+Session primary channel group (Default Channel Group),Sessions
+Direct,50
+Organic Search,4
+
+#  
+# Start date: 20251222
+# End date: 20260118
+Country ID,Active users
+BR,3
+CN,16
+DE,15
+IN,4
+US,14
+
+# Start date: 20251222
+# End date: 20260118
+Country,Active users
+CN,16
+DE,15
+US,14
+IN,4
+BR,3
+
+# How are active users trending?
+# Start date: 20251222
+# End date: 20260118
+Nth day,30 days,7 days,1 day
+0000,4,4,0
+0001,5,5,1
+0002,5,5,0
+0003,9,9,4
+0004,27,27,18
+0005,27,23,0
+0006,27,23,0
+0007,27,23,0
+0008,27,22,0
+0009,27,22,0
+0010,27,18,0
+0011,27,0,0
+0012,27,0,0
+0013,27,0,0
+0014,27,1,1
+0015,28,2,1
+0016,29,3,1
+0017,30,4,1
+0018,31,5,1
+0019,31,5,0
+0020,32,6,1
+0021,35,8,3
+0022,35,7,0
+0023,35,6,0
+0024,36,6,1
+0025,37,6,1
+0026,41,10,4
+0027,55,24,15
+
+# How well do you retain your users?
+# Start date: 20251207
+# End date: 20260117
+Date,Week 0,Week 1,Week 2,Week 3,Week 4,Week 5
+Dec 7 - Dec 13,0,0,0,0,0,0
+Dec 14 - Dec 20,4,0,0,1,0,-1
+Dec 21 - Dec 27,23,0,0,0,-1,-1
+Dec 28 - Jan 3,0,0,0,-1,-1,-1
+Jan 4 - Jan 10,4,0,-1,-1,-1,-1
+Jan 11 - Jan 17,10,-1,-1,-1,-1,-1
+
+#  
+# Start date: 20251222
+# End date: 20260118
+Page title and screen class,Views
+"HoneyConvert - Free HEIC to PNG, JPEG, WebP Converter | Convert iPhone Photos",13
+"Free HEIC Converter Online - PNG, JPG, WebP | HoneyConvert",11
+Contact HoneyConvert - Support & Help | Get in Touch,4
+HEIC Not Opening on Windows? 5 Quick Fixes (2025) | HoneyConvert,4
+Convert HEIC Without Losing Quality: Complete Guide | HoneyConvert,2
+About HoneyConvert - Free HEIC Converter Tool,1
+About HoneyConvert - Free HEIC to PNG Converter | Our Mission,1
+Batch Convert HEIC to JPG/PNG Free Online (2026) - No Limit,1
+Batch Convert HEIC to PNG/JPEG Free - Convert Multiple Files | HoneyConvert,1
+Contact Us - HoneyConvert Support,1
+"Convert HEIC Without Losing Quality (2026) - 100% Lossless, Free",1
+"HEIC Converter for Mac (2026) - Free, Works on Sonoma & Sequoia",1
+HEIC Converter for Mac: 3 Easy Methods (2025) | HoneyConvert,1
+HEIC Not Opening on Windows? 5 Fixes That Work (2026),1
+HEIC to JPEG vs PNG: Best Format for Your Photos (2026),1
+HEIC to JPEG vs PNG: Which Format Should You Convert To? | HoneyConvert,1
+HEIC to JPG Converter Free Online - No Software Needed,1
+HEIC to WebP Converter Free Online - Smallest File Size,1
+HEIC vs PNG: Complete Format Comparison Guide | HoneyConvert,1
+HEIC vs PNG: Which is Better? Complete Comparison (2026),1
+How to Convert HEIC to PNG Free - 4 Fast Methods (2026),1
+How to Convert HEIC to PNG: 4 Easy Methods (2025 Guide) | HoneyConvert,1
+Privacy Policy - HoneyConvert,1
+Privacy Policy - HoneyConvert | Data Protection & Security,1
+Terms of Service - HoneyConvert,1
+Terms of Service - HoneyConvert | Usage Guidelines,1
+What is HEIC? Complete Guide to Apple's Image Format | HoneyConvert,1
+"What is HEIC? Meaning, Definition & How to Open .HEIC Files (2026)",1
+Why Does iPhone Use HEIC? (And How to Change It) 2026 Guide,1
+Why iPhone Uses HEIC Format | Apple's Photo Format Explained | HoneyConvert,1
+
+#  
+# Start date: 20251222
+# End date: 20260118
+Event name,Event count
+page_view,59
+session_start,55
+first_visit,52
+user_engagement,23
+scroll,11
+
+# What are your top performing key events?
+# Start date: 20251222
+# End date: 20260118
+Event name,Key events
+
+
+# Where does your average 120d value come from?
+# Start date: 20251222
+# End date: 20260118
+First user primary channel group (Default Channel Group),Average 120d value
+
+
+#  
+# Start date: 20251222
+# End date: 20260118
+Item name,Items purchased
+
+
+# How does activity on your platforms compare?
+# Start date: 20251222
+# End date: 20260118
+Platform,Key events
