@@ -2,6 +2,7 @@
 
 Run with: python -m unittest test_app
 """
+import datetime
 import io
 import os
 import tempfile
@@ -125,6 +126,22 @@ class ConvertUrlTests(unittest.TestCase):
             resp = self.client.post('/convert-url', json={
                 'url': 'http://example.com/a.heic', 'size': 'abc'})
         self.assertEqual(resp.status_code, 400)
+
+
+class FooterYearTests(unittest.TestCase):
+    def test_every_page_footer_shows_the_current_year(self):
+        client = app_module.app.test_client()
+        year = str(datetime.date.today().year).encode()
+        pages = 0
+        for rule in app_module.app.url_map.iter_rules():
+            if 'GET' not in rule.methods or rule.arguments:
+                continue
+            resp = client.get(rule.rule)
+            if resp.status_code != 200 or b'class="footer-bottom"' not in resp.data:
+                continue
+            pages += 1
+            self.assertTrue(b'&copy; ' + year + b' HoneyConvert' in resp.data, rule.rule)
+        self.assertEqual(pages, 17)
 
 
 if __name__ == '__main__':
